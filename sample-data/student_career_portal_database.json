@@ -1,0 +1,44 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "2b81c1ed-1251-410a-89f3-4e9410fb7955",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1768641060809"
+        }
+      },
+      "favorite": {
+        "name": "student_career_portal"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "9a624d9a-720d-43a1-b819-caafab5bb2d4",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1768636588730"
+        }
+      },
+      "favorite": {
+        "name": "event-database"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
